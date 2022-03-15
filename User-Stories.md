@@ -39,6 +39,7 @@
 ## Optimal Path
 
 * As a logged in user I want to be able to find the most optimal path through the current layout while picking up all items
+ * While I'm on the '/' page I want to be able to find the most optimal path
 
 ## Layout
 
