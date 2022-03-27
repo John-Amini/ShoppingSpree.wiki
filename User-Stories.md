@@ -10,17 +10,17 @@
     * After submitting the form the website should log me in
       * So that I can access the site's whole functionality
   * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my entries (except my password).
 
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
+    * I would like to be able to enter my credential and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the log-in form.
       * So that I can access the site's whole functionality
   * When I enter invalid data on the log-in form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my entries (except my password).
 
 ### Demo User
 
@@ -33,12 +33,12 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to the log in page.
+    * I can log out of my account and be redirected to the splash page.
       * So that I can easily log out to keep my information secure.
 
 ## Optimal Path
 
-* As a logged in user I want to be able to find the most optimal path through the current layout while picking up all items
+* As a logged in user I want to be able to find the most optimal path through the current layout while picking up all items I've placed
  * While I'm on the '/' page I want to be able to find the most optimal path
 
 ## Layout
@@ -79,7 +79,7 @@
 ### Updating Items
 
 * As a logged in user I want to be able to update previously created items
- * When I am on the '/' page I want to be able to update the name and weight of items that I have created
+ * When I am on the '/' page I want to be able to update the name ,weight and color of items that I have created
 
 ### Deleting Items
 * As a logged in user I want to be able to delete items that I had previously created associated with the current layout
