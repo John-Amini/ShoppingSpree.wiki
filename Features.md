@@ -7,7 +7,7 @@
 * Logged-in User has the ability to create a new layout
 * Logged-in User has the ability to edit their layouts including name
 * Logged-in User has the ability to clear their layout
-* Logged-in User to delete their layout
+* Logged-in User has the ability to delete their layout
 
 # 2. Items
 * Logged-in User has the ability to read items from their list
